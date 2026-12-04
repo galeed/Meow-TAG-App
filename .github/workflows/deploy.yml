@@ -3,7 +3,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: ['main'] # O 'master', según tu rama principal
+    branches: ['gh-pages'] # O 'master', según tu rama principal
   workflow_dispatch:
 
 permissions:
